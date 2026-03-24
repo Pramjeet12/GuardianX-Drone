@@ -1,6 +1,6 @@
 # GuardianX Drone: AI-Powered Surveillance & Security Intelligence System
 
-> **"Intelligent Eyes in the Sky - Automated Threat Detection & Response"**
+**"Intelligent Eyes in the Sky - Automated Threat Detection & Response"**
 
 An intelligent AI-powered drone surveillance system that automatically detects security threats, generates real-time alerts, and answers natural language queries about monitored areas.
 
@@ -13,7 +13,7 @@ An intelligent AI-powered drone surveillance system that automatically detects s
 - Difficult to search through hours of footage for specific events
 - Traditional systems generate too many false alarms
 
-## GuardianX Drone Solution
+## Solution
 
 - **Automated object detection** using YOLOv8 (real-time, accurate)
 - **Intelligent rule-based alerts** (reduces false positives)
