@@ -1,0 +1,69 @@
+{
+    "zones": [
+        {
+            "name": "main_gate",
+            "latitude": 12.9716,
+            "longitude": 77.5946,
+            "description": "Main entrance gate to the property",
+            "restricted": false
+        },
+        {
+            "name": "garage",
+            "latitude": 12.9720,
+            "longitude": 77.5950,
+            "description": "Vehicle garage area",
+            "restricted": false
+        },
+        {
+            "name": "parking_lot",
+            "latitude": 12.9718,
+            "longitude": 77.5948,
+            "description": "Open parking area",
+            "restricted": false
+        },
+        {
+            "name": "warehouse",
+            "latitude": 12.9714,
+            "longitude": 77.5944,
+            "description": "Storage warehouse",
+            "restricted": false
+        },
+        {
+            "name": "restricted_zone_a",
+            "latitude": 12.9722,
+            "longitude": 77.5952,
+            "description": "Restricted access area - authorized personnel only",
+            "restricted": true
+        },
+        {
+            "name": "parking_zone_b",
+            "latitude": 37.7751,
+            "longitude": -122.4185,
+            "description": "Parking garage B - main area",
+            "restricted": false
+        },
+        {
+            "name": "entry_ramp_b",
+            "latitude": 37.7752,
+            "longitude": -122.4186,
+            "description": "Parking garage B - entry ramp",
+            "restricted": false
+        },
+        {
+            "name": "exit_ramp_b",
+            "latitude": 37.7753,
+            "longitude": -122.4187,
+            "description": "Parking garage B - exit ramp",
+            "restricted": false
+        },
+        {
+            "name": "restricted_zone_b",
+            "latitude": 37.7754,
+            "longitude": -122.4188,
+            "description": "Parking garage B - restricted maintenance area",
+            "restricted": true
+        }
+    ],
+    "threshold_meters": 100,
+    "coordinate_threshold": 0.0009
+}

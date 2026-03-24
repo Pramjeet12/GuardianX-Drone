@@ -1,0 +1,10 @@
+{
+    "drone_id": "drone_01",
+    "location": "main_property",
+    "property_name": "FlytBase Security Demo Site",
+    "fps": 30,
+    "start_time": "2026-01-20T00:00:00Z",
+    "video_file": "video.mp4",
+    "telemetry_file": "telemetry.csv",
+    "description": "Demo drone monitoring main property with gates, garage, and restricted areas"
+}

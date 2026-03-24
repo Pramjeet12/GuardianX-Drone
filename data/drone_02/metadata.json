@@ -1,0 +1,10 @@
+{
+    "drone_id": "drone_02",
+    "location": "parking_garage_b",
+    "property_name": "FlytBase Parking Facility",
+    "fps": 30,
+    "start_time": "2026-01-20T00:00:00Z",
+    "video_file": "video.mp4",
+    "telemetry_file": "telemetry.csv",
+    "description": "Demo drone monitoring parking garage B facility"
+}
